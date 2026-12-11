@@ -1,0 +1,33 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV1" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CCTV1.png" group-title="央视频道",CCTV1
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226304/index.m3u8
+#EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV2" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CCTV2.png" group-title="央视频道",CCTV2
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226306/index.m3u8
+#EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV3" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CCTV3.png" group-title="央视频道",CCTV3
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226308/index.m3u8
+#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV4" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CCTV4.png" group-title="央视频道",CCTV4
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226468/index.m3u8
+#EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV5" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/CCTV5.png" group-title="央视频道",CCTV5
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226305/index.m3u8
+#EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/河南卫视.png" group-title="河南频道",河南卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226938/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="河南都市频道" tvg-name="河南都市频道" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/河南都市频道.png" group-title="河南频道",河南都市频道
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226430/index.m3u8
+#EXTINF:-1 tvg-id="河南民生频道" tvg-name="河南民生频道" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/河南民生频道.png" group-title="河南频道",河南民生频道
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226433/index.m3u8
+#EXTINF:-1 tvg-id="郑州新闻综合" tvg-name="郑州新闻综合" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/郑州新闻综合.png" group-title="河南地市",郑州新闻综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226404/index.m3u8
+#EXTINF:-1 tvg-id="郑州豫剧频道" tvg-name="郑州豫剧频道" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/郑州豫剧频道.png" group-title="河南地市",郑州豫剧频道
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226405/index.m3u8
+#EXTINF:-1 tvg-id="郑州都市生活" tvg-name="郑州都市生活" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/郑州都市生活.png" group-title="河南地市",郑州都市生活
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226400/index.m3u8
+#EXTINF:-1 tvg-id="巩义" tvg-name="巩义" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/巩义.png" group-title="河南地市",巩义
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226499/index.m3u8
+#EXTINF:-1 tvg-id="南阳新闻综合" tvg-name="南阳新闻综合" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/南阳新闻综合.png" group-title="河南地市",南阳新闻综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226362/index.m3u8
+#EXTINF:-1 tvg-id="南阳科教" tvg-name="南阳科教" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/南阳科教.png" group-title="河南地市",南阳科教
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226371/index.m3u8
+#EXTINF:-1 tvg-id="镇平" tvg-name="镇平" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/镇平.png" group-title="河南地市",镇平
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226510/index.m3u8
+#EXTINF:-1 tvg-id="唐河" tvg-name="唐河" tvg-logo="https://elykia093.github.io/HA-CMCC-IPTV/logos/唐河.png" group-title="河南地市",唐河
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227063/index.m3u8
